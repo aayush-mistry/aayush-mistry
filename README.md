@@ -1,40 +1,135 @@
-# Hi, I'm Aayush Mistry
+# Hi, I'm Aayush Mistry 👋
 
-**Computer Science Diploma Student** at  
-**The Maharaja Sayajirao University of Baroda**
+### 🚀 Full Stack Developer | AI Enthusiast | Diploma IT Student
+
+🎓 Third Year Diploma in Information Technology  
+🏫 The Maharaja Sayajirao University of Baroda, Vadodara
 
 ---
 
-## About Me
+# 👨‍💻 About Me
 
-I am a motivated Computer Science diploma student with a strong interest in building secure, scalable, and modern software solutions. I enjoy exploring how technology can be used responsibly and effectively, with a focus on both development and security.
+I'm a passionate Full Stack Developer and Diploma IT student who enjoys building real-world software solutions that solve meaningful problems.
 
-Currently, I am expanding my knowledge and hands-on experience in multiple domains of computer science, while continuously improving my problem-solving and engineering skills.
+My interests lie in Full Stack Web Development, Artificial Intelligence, Machine Learning, and Cybersecurity. I enjoy transforming ideas into practical applications by combining modern technologies with clean, scalable, and maintainable code.
 
-## Areas of Interest
+I continuously challenge myself through personal projects, hackathons, and open-source contributions while learning new technologies and best software engineering practices.
 
-- **Web Development** (Frontend & Backend)
-- **Artificial Intelligence & Machine Learning**
-- **Cyber Security**
-- **Secure Development Practices**
+---
 
-## What I'm Working On
+# 🚀 What I'm Currently Working On
 
-- Strengthening core **programming and computer science fundamentals**
-- Building **real-world projects** to apply web and AI/ML concepts
-- Learning **secure coding principles** and cybersecurity basics
-- Exploring tools, frameworks, and best practices used in the industry
+- 📊 Student Performance Predictor
+- 💊 MedSecure AI – AI-powered Counterfeit Medicine Detection
+- 🤖 ATLAS AI – Autonomous Business Management Platform
+- 🔍 Zero-Sync Debugger – AI-assisted Production Debugging System
+- 🌱 IoT Smart Irrigation System using ESP32-CAM
 
-## Skills & Learning Focus
+---
 
-- Programming & Software Development
-- Secure and Clean Code Practices
-- Problem Solving & Logical Thinking
-- Continuous Learning and Self-Improvement
+# 💻 Tech Stack
 
-## Let's Connect
+### Languages
 
-I’m always open to learning, collaboration, and new opportunities.  
-Feel free to explore my repositories and connect with me!
+- Python
+- JavaScript
+- TypeScript
+- SQL
+- HTML
+- CSS
 
-*Thanks for visiting my GitHub profile!*
+### Frontend
+
+- React
+- Next.js
+- Vite
+- Tailwind CSS
+- Recharts
+
+### Backend
+
+- Node.js
+- Express.js
+- Flask
+- FastAPI
+
+### Database
+
+- SQLite
+- PostgreSQL
+- Supabase
+
+### Tools & Technologies
+
+- Git
+- GitHub
+- VS Code
+- Postman
+- Docker (Learning)
+- REST APIs
+
+### AI & Machine Learning
+
+- Python
+- Flask
+- FastAPI
+- OCR
+- Computer Vision
+- YOLO (Learning)
+
+---
+
+# 🌟 Areas of Interest
+
+- Full Stack Web Development
+- Artificial Intelligence
+- Machine Learning
+- Cybersecurity
+- Software Engineering
+- Cloud Technologies
+- Internet of Things (IoT)
+- Open Source
+
+---
+
+# 🏆 Projects
+
+- 📊 Student Performance Predictor
+- 💊 MedSecure AI
+- 🤖 ATLAS AI
+- 🔍 Zero-Sync Debugger
+- 🌱 Smart IoT Irrigation System
+- 🎓 ScholarWeb
+- 🏦 Kisan Credit Card Platform
+
+---
+
+# 🎯 Goals
+
+- Build impactful software products
+- Contribute to Open Source
+- Explore AI-powered applications
+- Improve system design and backend engineering skills
+- Learn cloud-native technologies
+- Become a skilled Software Engineer
+
+---
+
+# 📚 Currently Learning
+
+- Advanced React & Next.js
+- AI & Machine Learning
+- Backend System Design
+- Cybersecurity Fundamentals
+- Cloud Deployment
+- Docker & DevOps
+
+---
+
+# 🤝 Let's Connect
+
+I'm always open to collaborating on interesting projects, participating in hackathons, and connecting with developers.
+
+Feel free to explore my repositories, share feedback, or reach out!
+
+⭐ Thanks for visiting my GitHub profile!
